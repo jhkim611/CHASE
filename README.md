@@ -124,5 +124,10 @@ in `models.py` and update `build_model` to return it.
 ## Citation
 
 ```bibtex
-TBD
+@article{kim2026chasing,
+  title={Chasing Label Shifters: A Change-Aware Framework for Dynamic Graph Node Classification},
+  author={Kim, Junghoon and Choi, Seungyoon and Kim, Hyunsung and Park, Chanyoung},
+  journal={arXiv preprint arXiv:2610.17582},
+  year={2026}
+}
 ```
